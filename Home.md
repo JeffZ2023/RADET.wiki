@@ -6,3 +6,5 @@ sensor fission for autonomous vehicles:  strategies, methods....
 https://www.youtube.com/watch?v=2Fcmh7SLPBI
 
 NVRadarNet
+
+A great blog explaining the mAP, PR well https://www.v7labs.com/blog/mean-average-precision#h1
