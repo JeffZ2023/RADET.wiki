@@ -11,3 +11,6 @@ A great blog explaining the mAP, PR well https://www.v7labs.com/blog/mean-averag
 
 RadarDetection using FFT+DL: Vehicle
 detection with automotive radar using deep learning on range-azimuthdoppler tensors
+
+
+PyTorch for deep learning with python bootcamp- Udemy
