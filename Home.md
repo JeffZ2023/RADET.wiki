@@ -17,3 +17,9 @@ PyTorch for deep learning with python bootcamp- Udemy
 
 How to split datasets
 https://towardsdatascience.com/how-to-split-data-into-three-sets-train-validation-and-test-and-why-e50d22d3e54c
+
+
+Question lists
+1) what is pillars? 
+2) what is batch? batch size election
+3) what is coors_out, what is
