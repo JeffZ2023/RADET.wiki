@@ -22,4 +22,8 @@ https://towardsdatascience.com/how-to-split-data-into-three-sets-train-validatio
 Question lists
 1) what is pillars? 
 2) what is batch? batch size election
-3) what is coors_out, what is
+3) what is coors_out, what is npoints_per_pillar?
+
+
+https://machinelearningmastery.com/pytorch-tutorial-develop-deep-learning-models/
+
