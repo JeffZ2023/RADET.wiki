@@ -16,6 +16,8 @@ detection with automotive radar using deep learning on range-azimuthdoppler tens
 PyTorch for deep learning with python bootcamp- Udemy
 
 How to split datasets
+
+
 https://towardsdatascience.com/how-to-split-data-into-three-sets-train-validation-and-test-and-why-e50d22d3e54c
 
 
@@ -24,6 +26,6 @@ Question lists
 2) what is batch? batch size election
 3) what is coors_out, what is npoints_per_pillar?
 
-
+https://github.com/sgrvinod/a-PyTorch-Tutorial-to-Object-Detection/blob/master/README.md
 https://machinelearningmastery.com/pytorch-tutorial-develop-deep-learning-models/
 
